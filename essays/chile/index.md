@@ -6,7 +6,7 @@ thumbnail: images/figure_1.jpg
 summary: How a Mesoamerican crop became the defining flavor of the American Southwest—and why one plant changed everything.
 ---
 
-# Chiles: The Heat That Built the Southwest
+# Chiles: The Heat That Built the Southwest 2
 
 Before the Spanish arrived, before the United States existed, before the concept of the Southwest was even imagined, there were chiles. Not the long red ristras you see hanging on gallery walls, not the hot sauces in grocery stores, not even the dried red chile sauce that defines New Mexican cooking. But *chiles*—wild, small, incredibly pungent plants that grew in what is now Mexico and Central America.
 
